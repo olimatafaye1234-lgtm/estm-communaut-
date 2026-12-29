@@ -6,7 +6,7 @@ import { SiteHeader } from "@/components/organisms/site-header/site-header";
 import styles from "./logout.module.css";
 
 export const metadata = { title: "Déconnexion | Blog officiel de l'ESTM" };
-
+export const dynamic = 'force-dynamic';
 export default async function LogoutPage() {
   const session = (await cookies()).get("estm_session");
   if (!session) redirect("/login");
